@@ -1,6 +1,6 @@
 Inserte logo
 
-##Chords of destiny
+## Chords of destiny
 
 Sumérgete en la piel de Steve, un joven rockero que emprenderá un viaje para descubrir la verdad tras el asesinato de su padre y restablecer el ritmo del mundo.
 
@@ -8,9 +8,9 @@ Sumérgete en la piel de Steve, un joven rockero que emprenderá un viaje para d
 
 Chords of destiny es un juego "Hack and Slash" sobre música. 
 
-##Contact
+## Contact
 
 Inserte aquí su logo de empresa
 
-###**MIEMBROS**
+### **MIEMBROS**
 
