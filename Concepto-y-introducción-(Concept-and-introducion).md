@@ -1,5 +1,5 @@
+**Nombre del juego**  | Chords of Destiny
 ------------ | -------------
-**Nombre del juego** | Chords of Destiny
 **Desarrollador** | Empire Studio
 **Género(s)**| Hack and slash
 **Modos de juego**| Un jugador
