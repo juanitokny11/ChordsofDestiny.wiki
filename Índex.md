@@ -1,4 +1,4 @@
-1.Concepto y introducción (Concept and introducion)
+[1. Concepto y introducción. (Concept and introduction.)](https://github.com/juanitokny11/ChordsofDestiny/wiki/1.-Concepto-y-introducci%C3%B3n-(Concept-and-introducion))
 2.Visión general del juego (General vision of the game)
 3.Mecánicas del juego (Game mechanics)
 4. Estados de juego(Game Stats)
