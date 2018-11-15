@@ -10,28 +10,3 @@ Chords of destiny es un juego "Hack and Slash" sobre música.
 
 
 
-## Contact
-
-Inserte aquí su logo de empresa
-
-### **MIEMBROS**
-
-**Paula Ruiz**
-Correo/ e-mail: 
-Portfolio: 
-
-**Ismael Moreno**
-Correo/ e-mail: 
-Portfolio: 
-
-**Juan Naharro**
-Correo/ e-mail: 
-Portfolio: 
-
-**Albert Caminal**
-Correo/ e-mail: 
-Portfolio: 
-
-
-
-
