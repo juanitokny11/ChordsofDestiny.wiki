@@ -1,2 +1,7 @@
-1.
-2.
+1.Concepto y introducción (Concept and introducion)
+2.Visión general del juego (General vision of the game)
+3.Mecánicas del juego (Game mechanics)
+4. Estados de juego(Game Stats)
+5. Interfaces(Interfaces)
+6.Niveles (Levels)
+7. Personajes y enemigos(Characters and enemies)
