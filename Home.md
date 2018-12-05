@@ -1,4 +1,4 @@
-![](https://github.com/juanitokny11/ChordsofDestiny/blob/master/Concept%20Art/Logos/Logo_02_presentacion.png)
+               ![](https://github.com/juanitokny11/ChordsofDestiny/blob/master/Concept%20Art/Logos/Logo_02_presentacion.png)
 
 ## Chords of destiny
 
